@@ -1,0 +1,10 @@
+Uploads/
+docs/
+.env*
+*.log
+tests/
+screenshots/
+supabase/
+scripts/
+test-results/
+playwright-report/
