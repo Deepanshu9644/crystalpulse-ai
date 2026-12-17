@@ -1,5 +1,14 @@
 # CrystalPulse AI
 
+## [Sign in to the live demo](https://crystalpulse-ai.vercel.app/login)
+
+| Role | Email | Password |
+| --- | --- | --- |
+| Manager | manager@crystalpulse.example | `Manager@1234` |
+| Employee | employee01@crystalpulse.example | `Employee@1234` |
+
+These accounts are shared publicly. Use synthetic information only. Submitted reviews are permanent and visible to other demo users with access to that role.
+
 Managers need a quick way to see which monthly reviews remain and write useful feedback. Employees need private access to that feedback and a clear view of how their scores change. This synthetic demo supports one manager and 20 employees.
 
 ![Sign-in screen](screenshots/login-768.png)
@@ -48,7 +57,7 @@ npm run test:e2e
 
 ## Deployment
 
-Import the approved repository into Vercel with Node 24 and the Next.js preset. Configure the public Supabase values, exact HTTPS APP_ORIGIN and server AI settings. Keep administration and seed variables local. Set the function duration above the 12-second provider deadline. Verify login, role isolation, submission, employee reload and a synthetic Gemini draft on the hosted origin before sharing. No public deployment or GitHub link is available yet.
+Import the approved repository into Vercel with Node 24 and the Next.js preset. Configure the public Supabase values, exact HTTPS APP_ORIGIN and server AI settings. Keep administration and seed variables local. Set the function duration above the 12-second provider deadline. Verify login, role isolation, submission, employee reload and a synthetic Gemini draft on the hosted origin before sharing. The public demo is linked above.
 
 Shared demo accounts, limited AI grounding and missing account recovery restrict this to synthetic evaluation. Future work includes individual identities, feedback correction history and measured coaching quality.
 
